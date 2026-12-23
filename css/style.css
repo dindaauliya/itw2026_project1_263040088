@@ -7,12 +7,37 @@
 }
 
 html {
-    background-color: #1A2868;
+    background-color: #101329;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: linear-gradient(to bottom, #1A2868, #3B5998);
+    background-color: linear-gradient(to bottom, #1A2868, #3B5998);
     margin: 0;
-    color: #333;
+    color: #e9ebf6;
+}
+
+h1, h2, h3 {
+    font-family: rubik, sans-serif;
+    text-wrap: balance;
+    letter-spacing: 0.01em;
+    line-height: 1.08;
+}
+
+header h1 {
+    font-size: 100px;
+    margin-bottom: 15px;
+    color: #AAB4FF;
+    text-align: center;
+}
+
+.navbar nav-menu{
+    background-color: #1e293b;
+    padding: 15px 50px;
+    border-bottom: 2px solid #334155; 
+    overflow: auto;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
 }
