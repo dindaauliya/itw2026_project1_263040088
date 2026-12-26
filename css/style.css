@@ -52,6 +52,7 @@ header {
     padding: 18px 10%; 
     border-bottom: 1px solid #2a3158; 
     z-index: 9999;
+    transition: 0.3s;
 }
 
 
@@ -59,7 +60,7 @@ header {
     display: flex; 
     flex-wrap: wrap; 
     align-items: center; 
-    gap: 30px; 
+    gap: 10px; 
 }
 
 
@@ -93,7 +94,8 @@ header {
 
 .judul h1 {
     margin: 0;
-    font-size: clamp(40px, 100px, 180px); 
+    /* font-size: 150px; */
+    font-size: clamp(40px, 12vw, 380px); 
     line-height: 1; 
     color: #aab4ff; 
 }
@@ -176,6 +178,7 @@ nav {
     flex-wrap: wrap;
     align-items: center;
     gap: 30px;
+    
 }
 
 .nav menu {
@@ -195,6 +198,7 @@ nav {
     text-decoration: none;
     transition: background 0.3s, color 0.3s;
     text-shadow: #a5adc9;
+    
 }
 
 .nav-menu a:focus-visible {
@@ -281,4 +285,60 @@ hr {
   width: 84%;
   margin: 20px auto;
 }
+
+.about-section {
+    padding: 80px 8%;
+}
+
+.about-container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    text-align: left;
+}
+
+.section-subtitle {
+    color: #ff6b82;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: left;
+}
+
+.section-subtitle::before {
+    content:"●";
+    color: #f0c030;
+}
+
+.about-section h2 {
+    color: #aab4ff;
+    font-size: 48px;
+    margin: 10px 0 20px;
+    text-align: left;
+}
+
+.about-section p:not(.section-subtitle) {
+    color: #a9afc7;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.about-section p span {
+    color: #ff6b82;
+    font-weight: 700;
+}
+
+.skills-section {
+    padding: 60px 5%;
+}
+
+.skills-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 30px;
+    text-align: left;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 28px;
+    background: linear-gradient(100deg, rgba(160,165,190,0.85), rgba(45, 54, 100, 0.92) 30%, rgba(105,118,180,0.88) 75%, rgba(40,48,90,0.92)), url("../img/project-1.webp/noisy-background.jpg");
 
