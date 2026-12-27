@@ -297,7 +297,34 @@ hr {
     background: none;
     box-shadow: none;
     text-align: left;
+    
 }
+
+.about-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.about-header h2 {
+    margin: 0;
+    font-size: clamp(28px, 7vw, 48px);
+}
+
+.about-section .about-header img {
+    width: clamp(60px, 12vw, 100px);
+    height: auto;
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .about-section .about-container {
+        padding: 0 24px;
+    }
+}
+
 
 .section-subtitle {
     color: #ff6b82;
@@ -363,7 +390,7 @@ hr {
 
 .skills-section .skills-subtitle {
     color: #a9afc7;
-    font-size: 14px;
+    font-size: 40px;
     font-weight: 700;
     letter-spacing: 2px;
     text-align: left;
@@ -419,3 +446,4 @@ hr {
     font-weight: 600;
     font-size: 15px;
 }
+
