@@ -162,47 +162,55 @@
         <hr>
 
         <!-- 2.5 CONTACT SECTION -->
-            <section id="contact" class="contact-section">
-                <div class="contact-left">
+            <section id="contact" class="kontak">
+                <div>
                     <p class="tag">KONTAK</p>
                     <h2 class="big">Mari bekerja sama</h2>
-                </div>
-                <div class="contact-container">
-                    <p class="section-subtitle">CONTACT ME</p>
-                    <h2>Contact</h2>
-                    <ul class="contact-list">
-                        <li>
-                            <img src="img/project-1.webp/whatsapp.png" alt="WhatsApp">
-                            <div class="info">
-                                <small>TELEPON</small>
-                                <p id="telp">085577634587</p>
-                            </div>
-                            <button class="copy" data-target="telp">Salin</button>
-                        </li>
-                        <li>
-                            <img src="img/project-1.webp/instagram.png" alt="Instagram">
-                            <div class="info">
-                                <small>INSTAGRAM</small>
-                                <p>@dnda_aulll</p>
-                            </div>
-                            <a class="btn-follow" href="https://www.instagram.com/dnda_aulll/" target="_blank">Follow</a>
-                        </li>
-                    </ul>
+                    
                     <form action="#" method="post">
                         <label for="nama">Nama</label>
                         <input type="text" id="nama" name="nama" required>
 
                         <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
+                        <input type="email" id="emai" name="email" required>
 
                         <label for="pesan">Pesan</label>
-                        <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                        <textarea name="pesan" id="pesan" rows="5" required></textarea>
 
                         <button type="submit">Kirim</button>
                     </form>
-                    
                 </div>
+                <ul class="contact-list">
+                    <li>
+                        <img src="img/project-1.webp/whatsapp.png" alt="WhatsApp">
+                        <div class="info">
+                            <small>TELEPON</small>
+                            <p id="telp">085577634587</p>
+                        </div>
+                        <button class="copy" data-target="telp">Salin</button>
+                    </li>
+                    <li>
+                        <img src="img/project-1.webp/instagram.png" alt="Instagram">
+                        <div class="info">
+                            <small>INSTAGRAM</small>
+                            <p>@dnda_aulll</p>
+                        </div>
+                        <a class="btn-follow" href="https://www.instagram.com/dnda_aulll/" target="_blank">Follow</a>
+                    </li>
+                </ul>
             </section>
+
+            <script>
+                document.querySelectorAll('#contact .copy').forEach(function (tombol) {
+                    tombol.onclick = function () {
+                    const teks = document.getElementById(tombol.dataset.target).textContent;
+                    navigator.clipboard.writeText(teks).then(function () {
+                        tombol.textContent = 'Tersalin';
+                        setTimeout(function () { tombol.textContent = 'Salin'; }, 1500);
+                    });
+                    };
+                });
+            </script>
         <hr>
 
     </main>
