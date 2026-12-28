@@ -11,11 +11,11 @@ Website ini terdiri dari beberapa bagian utama, yaitu Home, About, Skills, Proje
 
 ## Desain
 - Palet warna :
-    * Primary Color: Navy Blue ('#101329') Dipilih untuk memberikan kesan profesional, tegas, dan terpercaya sebagai warna utama website.
-    * Secondary Color: Crimson Red ('#FF6A82') ('#C51E43') ('#C41230') Digunakan untuk memberikan sentuhan berani, energik, dan kreatif pada elemen penting.
-    * Accent Color: Golden Yellow ('#F0C030') Dipilih sebagai warna aksen untuk menciptakan kesan ceria, hangat, dan menarik perhatian.
-    * Supporting Color: Lavender ('#A5ADC9')  Digunakan sebagai warna pendukung untuk memberikan kesan modern, artistik, dan dinamis.
-    * Light Background: Cream ('#F5F3EE')  Digunakan sebagai warna pendukung untuk memberikan kesan modern, artistik, dan dinamis.
+    * Navy Blue ('#101329') ('#2a3158') ('#1b2868') Dipilih untuk memberikan kesan profesional, tegas, dan terpercaya sebagai warna utama website.
+    * Crimson Red ('#FF6A82') ('#C51E43') ('#C41230') Digunakan untuk memberikan sentuhan berani, energik, dan kreatif pada elemen penting.
+    * Golden Yellow ('#F0C030') Dipilih sebagai warna aksen untuk menciptakan kesan ceria, hangat, dan menarik perhatian.
+    * Lavender ('#A5ADC9')  Digunakan sebagai warna pendukung untuk memberikan kesan modern, artistik, dan dinamis.
+    * Light Background: Cream ('#F5F3EE') ('#fffaea') Digunakan sebagai warna pendukung untuk memberikan kesan modern, artistik, dan dinamis.
     * Dark Background: Dark Navy ('#101329') Digunakan sebagai latar Dark Mode untuk menciptakan tampilan yang elegan dan tetap nyaman dipandang.
     * Font Color: ('#8A0D22') Dipilih untuk memberikan kesan elegan, tegas, dan berkarakter. Warna merah marun ini digunakan agar teks terlihat menonjol sekaligus memperkuat identitas visual website.
     

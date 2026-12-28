@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Portofolio Dinda Auliya Shafira</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/profile.css">
@@ -12,6 +12,11 @@
     <header>
         <div class="navbar">
             <div class="logo"><span>DA</span>Dinda Auliya Shafira</div>
+            <input type="checkbox" id="tema" class="cek">
+            <label for="tema" class="theme" title="Ganti tema"></label>
+
+            <input type="checkbox" id="buka-menu" class="cek">
+            <label for="buka-menu" class="burger">☰</label>
             <nav>
                 <ul class="nav-menu">
                     <li><a href="#home"><strong>Home</strong></a></li>
@@ -19,7 +24,6 @@
                     <li><a href="#skills"><strong>Skills</strong></a></li>
                     <li><a href="#projects"><strong>Projects</strong></a></li>
                     <li><a href="#contact"><strong>Contact</strong></a></li>
-                    <li><button class="theme" aria-label="Ganti tema">☀</button></li>
                 </ul>  
             </nav>
         </div>
@@ -35,9 +39,7 @@
     </header>
     <hr>
 
-    <script>
-        document.querySelector('.theme').onclick = () => document.body.classList.toggle('light');
-    </script>
+
 
     <!--2. KONTEN UTAMA -->
     <main>
@@ -118,7 +120,7 @@
         <!-- 2.4 PROJECTS SECTION -->
             <section id="projects" class="work">
                 <div class="projects-container">
-                    <p class="project-subtitle">MY PROJECTS</p>
+                    <!-- <p class="project-subtitle">MY PROJECTS</p> -->
                     <h2>Projects</h2>
                     <ul class="work-list">
                         <li class="work-card">
@@ -169,13 +171,13 @@
                     
                     <form action="#" method="post">
                         <label for="nama">Nama</label>
-                        <input type="text" id="nama" name="nama" required>
+                        <input type="text" id="nama" name="nama" required autocomplete="name">
 
                         <label for="email">Email</label>
-                        <input type="email" id="emai" name="email" required>
+                        <input type="email" id="emai" name="email" required autocomplete="email">
 
                         <label for="pesan">Pesan</label>
-                        <textarea name="pesan" id="pesan" rows="5" required></textarea>
+                        <textarea name="pesan" id="pesan" rows="5" required autocomplete="off"></textarea>
 
                         <button type="submit">Kirim</button>
                     </form>
@@ -187,7 +189,7 @@
                             <small>TELEPON</small>
                             <p id="telp">085577634587</p>
                         </div>
-                        <button class="copy" data-target="telp">Salin</button>
+                        <a class="copy" href="https://wa.me/6285577634587" target="_blank">Chat</a>
                     </li>
                     <li>
                         <img src="img/project-1.webp/instagram.png" alt="Instagram">
@@ -199,19 +201,11 @@
                     </li>
                 </ul>
             </section>
-
-            <script>
-                document.querySelectorAll('#contact .copy').forEach(function (tombol) {
-                    tombol.onclick = function () {
-                    const teks = document.getElementById(tombol.dataset.target).textContent;
-                    navigator.clipboard.writeText(teks).then(function () {
-                        tombol.textContent = 'Tersalin';
-                        setTimeout(function () { tombol.textContent = 'Salin'; }, 1500);
-                    });
-                    };
-                });
-            </script>
         <hr>
     </main>
+    <footer class="kaki">
+        <p>&copy; 2026 Dinda Auliya Shafira</p>
+        <p>Informatics Engineering Student · Universitas Pasundan</p>
+    </footer>
 </body>
 </html>
