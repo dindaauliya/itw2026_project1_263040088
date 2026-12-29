@@ -29,8 +29,8 @@ Website ini terdiri dari beberapa bagian utama, yaitu Home, About, Skills, Proje
 - Noise Background dari magnific (https://downloadscdn6.magnific.com/1194/8/7547.jpg?filename=noisy-background.jpg&token=exp=1798106704~hmac=82702844d865a09a5dcb95cc6c33bdfe&filename=7547.jpg)
 - logo canva (https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBb8YkqrmoFjcMUJULGOJelC8Ine_BvOlvZ_c8f6Cr9YsezlXNTSuDxwdHYQQUld3hgZ5BMUud35l9ZrayGmr4xA-&format=source)
 - logo css (https://www.flaticon.com/download/icon/5968242?icon_id=5968242&author=274&team=274&keyword=Css+3&pack=packs%2Fprogramming-database-1&style=1341&format=png&color=%23000000&colored=2&size=512&selection=1&premium=0&type=standard&token=0cAIVhkDH7h_BZcQGddTvdIzy6Vae9rVU7YOUfJN1g9LaqYbnXdeZMSkyUJSfStq3Nx0gNj8ezcQ6l9HmtDgL7UeQqI1LIinzo6PQjYbysKktGHd8Q8HVhO7SLBQlM7eiATbc6HBTQaVS0112RvNimnbg1LJfv_zCnw6aYFL010uwUmzux_r73ThD9dNT77GxuZhrl9HcehAr9jkMvgE5yTGqrKitec0czUF5NEXZxBNlH5e14r_cBriN1XxBdCwryVCh_2I4xvo4gYC7I8zgSt5SqBPaHu-0ploUx-Ji8-axThxJbI9WLprYxWgFOJsoIxKvmcv3n7OTZaGdgFr8qB6YmDHhXjdoJOB0XxkOuruvkNbqStm3iMlIxcV3CKGUFWLz18pdV65uhiCEqN2RNth0L2AcqfVuVtoj5DpDkofSZOUbkUQ53qLJjXq2Ifat54Vf0LiosAtkxDJTPvA2jYsXFvDINuT0Hi7nAooWjJXXHVnQOlCCzZoL1iT1l_SQ8NX6vKhTIN-U6WRJoHcJndpMR_-wgieMcH1OwX_a5HcPXrfAVOKfWQFmayJ5VCzOQuExTSxBu_SzqUwJY6rHcoxnFKc_gr0WXDKafBCE-uIpx2IU1CgdDgR16TLSOzpzkoenA-eMR3fPYgzg47rhpa8IyAPue_Uz560MX8gB-jpRQ7niqU4v3idlCmbPYYoXqT2D5_6cMhp2PIOiqoG42JTCr1NTx20JQZX6KyV0pbzYmYBy9neGuXSBTcWz9XeGqtacl1mBx5Q_GSjaBqSMxp5ZeTKpt2vEzHs2mvzWlh-PQWfcs74h-B2QRGBFIx_dzFFyLtkHw4BIexMhpe93F6XqnlMN1oEqLwULCFznSJdBqavOB1cff7EiHPeDNsVXsp83yW-u7BxQQCKAIBnshnEhBGDCJ4V9STz_BL6jUC_isbGMlqMPUTxfJq70r1XxsMmMAy5a2Q4-VkcX4s8-ODK-7NJnqcmIEYk8mG2JTpk1X5B9InpsY85iwAcAXTcL3ZBXjLw4isCR1KSPFtNuia0BmE00qsPL0_RNM_mbP7tUazUx72gysRga3lky1nONATvalgDN9OGDGZ7ffly8Yh-DV0G9eloUIyYrFSeZGqSnOQ_F5qV36DpGj7vBBKtFx3RwVwI3LovHVTgU-QqhHjo_fufEsR2ZB7W2aLJVo0q_CMzoAf73d6SQtILYarBoTGPdI8k9vMNiFpKxixo4sAX0-8-C9TG8FRBm3vBgCV7d9EwoLPnoWV5Y4C6mPzLL2G8A4f29CEHnULF6Vjnn4DywXl5Bs6iZ7FMRYEK2RGa62rKyVPCtI3tsqqy2uYFP_UrjG23YoU8GdWiBwv0OIgn6AES6_O4qmbADNyDE0JSSz8Kz6xBUp1pdhOqO4ojL3lTopPtcLNO1u_I6BCzA7pElPuqO6u5g1xUNE10ZUQmbnBmDmnsHzTUf6ghV171NJ1IgsOHr0YI4qcmEc0e8jNki-kcfIirzQDW-H9P73trlG0gdHGPNru5fU9Ildzl6-IrShMnTtoQgv9CHr9tSZxmSosQvmOnQgF03BM0WY-rRELnXvmL3anohPmOtQcj4cJTP5iM6XL65-xldqJCrqBSRxZ0nJguC0brbrVT_Ak0pPuRwXahqQIoTXXH-eh-lULDg76vPQnth2jQN_OnBSMZ4Xdsy9ac6IOW_2bIGi5TJBG6Dm4WHaEnwC6i3Bp30LnzD8vd06oze6GTwhqtccf7jHbyMIZiGDuyKSRcpqBXzJc9DMAMm1jpQWJWuEgXVJ8kf7QE4-DYw57pPZoLIqcFUMpLBHHaNqKBYf1C1iO_1SgYX37Mu319Frp4yU31F8ZqVk_ulEGPLmt-8xk14zlK35G1mLNh2R7RmhmHSMzbPTuWnG9JvTl4xO2iPzZL_vdBpdcp2vcEpYkE8GO5T9OYhgKDUCV6d7lg_H4YoRoDPVbSMWKh5brVnzr0dJFFylwuu1K67ghbX3-jrKGqfxKa4P3m-E4WDHzwl-Bp55spSYmMWnZj8Iv48ipt9dFZXN6EvsyP9PJkN2-mqo9RqR1kfY6rmdJUmzbKdMcOcCmLyaKBDDABXDjhcFSf4hf958bkokzI0MZX4XZXY_KZJ3pB_f1WUZ-dFfMiaJGavreq2tkLrmOsC7jQ69ZzHOKwJdo-7zJLxW6DoJPV4Ly8mrO-y59IycURtVeclskOg3tmM4vMaMq8uWZdwPP4SH0gVhgk7GoozmpwoYlQZg2sGTHUv1zhpW9JTeCFhCjcMZM_Wq-Wic65e467LY56R-0RF7SQNrjVfRuVPwFrAK_mWTLvPS3wKLSqIOdU6v55KQMfBCTanLDsy2cOtIC6vqqzhl1bciyVAyTXNMHuuJscHsFnggNyVoVTkyWz0RRcuSDz3i4qDkR1qbhRsVKKfIkvp4gWhsZGB2qul5FRKC0ZkAqWhTJMh7MoyePX3ple2_rERY_Cdb5UtN4Kg)
-- tumbhnail gamer & streamer afif generate dari chatGPT (link) 
-- tumbhnail website noah generate dari chatGPT (link)
+- tumbhnail gamer & streamer afif generate dari chatGPT (https://chatgpt.com/s/m_6b33e8c898f081918d8f9b81a60c103f) 
+- tumbhnail website noah generate dari chatGPT (blob:https://chatgpt.com/df949ac1-f2dd-49e4-a70c-b6d230c302e0)
 - Logo gmail dari web flaticon (https://www.flaticon.com/download/icon/5968534?icon_id=5968534&author=274&team=274&keyword=Gmail&pack=packs%2Fgoogle-workspace&style=1341&format=png&color=%23000000&colored=2&size=512&selection=1&premium=0&type=standard&search=logo+gmail)
 - logo html dari web flaticon (https://www.flaticon.com/download/icon/1051277?icon_id=1051277&author=227&team=227&keyword=Html&pack=packs%2Fsocial-media-49&style=3&format=png&color=%23000000&colored=2&size=512&selection=1&premium=0&type=standard&search=html+logo)
 - logo instagram dari web flaticon (https://www.flaticon.com/download/icon/174855?icon_id=174855&author=166&team=166&keyword=Instagram&pack=packs%2Fsocial-media-logos-2&style=6&format=png&color=%23000000&colored=2&size=512&selection=1&premium=0&type=standard&search=logo+instagram)
@@ -51,3 +51,23 @@ Website ini terdiri dari beberapa bagian utama, yaitu Home, About, Skills, Proje
 | 2026-12-28 | Claude | Hamburger menu, responsif, tema terang | Snippet Kode, saya ambil dan edit sedikit |
 | 2026-12-29 | Claude | Transisi hamburger menu | Snippet CSS |
 |2026-12-29| Claude |Belajar CSS Variables (:root) dan gradasi| penjelasan & contoh kode |
+
+## Bonus Teknis
+
+
+
+### Lighthouse Report
+
+Pengujian website menggunakan Google Lighthouse menghasilkan skor sebagai berikut:
+
+| Kategori | Skor |
+|---|---:|
+| Performance | 100 |
+| Accessibility | 94 |
+| Best Practices | 77 |
+| SEO | 100 |
+
+Skor Accessibility dan SEO telah memenuhi ketentuan bonus teknis, yaitu minimal 90.
+
+**Bukti hasil pengujian Lighthouse:**
+![Hasil Lighthouse](./img/project-1.webp/lighthouse-report-webp.jpeg)
