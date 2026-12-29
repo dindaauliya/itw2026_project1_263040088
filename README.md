@@ -71,3 +71,22 @@ Skor Accessibility dan SEO telah memenuhi ketentuan bonus teknis, yaitu minimal 
 
 **Bukti hasil pengujian Lighthouse:**
 ![Hasil Lighthouse](./img/project-1.webp/lighthouse-report-webp.jpeg)
+
+
+### Dark Mode
+
+Website ini mendukung fitur Dark Mode secara otomatis menggunakan CSS `prefers-color-scheme`, sehingga tampilan tema akan menyesuaikan preferensi tema perangkat pengguna.
+
+Pengaturan warna menggunakan CSS Variables agar warna pada setiap elemen website dapat dikelola secara konsisten.
+
+**Teknologi yang digunakan:**
+- `@media (prefers-color-scheme: dark)`
+- CSS Custom Properties (`:root` dan `var()`)
+- Tanpa JavaScript.
+
+**Lokasi kode Dark Mode:** `css/style.css`
+
+- Baris 3–23: CSS Variables untuk tema default.
+- Baris 26–46: Pengaturan tema gelap menggunakan `prefers-color-scheme`.
+- Baris 824–887: Tombol pengaturan tema Light dan Dark menggunakan CSS.
+- Baris 889–900: Penyesuaian tema otomatis berdasarkan preferensi perangkat.
