@@ -14,7 +14,9 @@
     height: 350px; 
     max-width: 80vw; 
     max-height: 80vw; 
+    animation: muncul-pelan 0.9s ease-out forwards;
 }
+
 
 
 #home .foto img {
@@ -28,7 +30,10 @@
     object-position: center 25%; 
     border-radius: 50%; 
     border: 3px solid #6b7ae0; 
+    
 }
+
+
 
 #home .bintang { 
     position: absolute; 
@@ -111,3 +116,9 @@
     url("../img/project-1.webp/noisy-background.jpg");
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 10px 25px rgba(0,0,0,0.3);
 }
+
+@keyframes muncul-pelan {
+    from {opacity: 0; transform: translateY(20px); filter:blur(4px)}
+    to { opacity: 1; transform: translateY(0); filter: blur(0);}
+}
+
