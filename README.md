@@ -90,3 +90,9 @@ Pengaturan warna menggunakan CSS Variables agar warna pada setiap elemen website
 - Baris 26–46: Pengaturan tema gelap menggunakan `prefers-color-scheme`.
 - Baris 824–887: Tombol pengaturan tema Light dan Dark menggunakan CSS.
 - Baris 889–900: Penyesuaian tema otomatis berdasarkan preferensi perangkat.
+
+### Form Terkirim
+
+Form kontak mengirim pesan lewat layanan Formspree, tanpa JavaScript.
+
+**Lokasi kode:** `index.html`, baris 214 (tag `<form>`)
