@@ -22,7 +22,6 @@ Website ini terdiri dari beberapa bagian utama, yaitu Home, About, Skills, Proje
 - Font
     * Poppins : Dipilih karena memiliki karakter geometris, bersih, dan minimalis. Font ini cocok digunakan untuk teks navigasi maupun deskripsi karena memberikan kesan modern dan nyaman dibaca.
     * Rubik : Dipilih karena memiliki bentuk huruf yang modern, sedikit membulat, dan mudah dibaca. Font ini memberikan kesan ramah sekaligus profesional.
-    * Playfair Display : Dipilih karena memiliki karakter serif yang elegan dan artistik. Font ini memberikan sentuhan klasik dan berkelas untuk memperkuat tampilan visual website.
 
 ## Kredit Aset
 - Logo Universitas Pasundan dari website Wikimedia (https://upload.wikimedia.org/wikipedia/id/f/fb/Logo_UNPAS.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original)
